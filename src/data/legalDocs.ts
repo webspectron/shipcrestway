@@ -205,7 +205,7 @@ export function legalDocs({ email, address }: LegalContact): LegalDoc[] {
         {
           heading: 'Liability and declared value',
           body: [
-            'Our liability for loss or damage is limited. Unless you declare a value and take extended cover when you book, compensation is limited to the standard liability for your service and route, as confirmed at booking. We are not liable for delays or for indirect losses.'
+            'Our liability for loss or damage is limited. All shipments must be fully insured before dispatch; our Insurance Policy sets out the cover. Apart from that insurance, our compensation is limited to the standard liability for your service and route, as confirmed at booking. We are not liable for delays or for indirect losses.'
           ]
         },
         {

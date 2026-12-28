@@ -151,7 +151,7 @@ Only open items are listed. Numbers are kept stable because code and docs refer 
 | 7 | Real partner/carrier logos you're authorised to show. Home shows "Modes we connect". | 3.14 |
 | 8 | Certifications/licences you actually hold (e.g. IATA, customs broker licence, ISO). | 3.2, 3.4 |
 | 9 | **Social media links.** `SOCIAL` in `brand.ts` is empty, so no social icons show. | 3.1 |
-| 11 | **Lawyer review of legal pages** (all five tabs, CONTENT §13.1). Drafts are live on `#/legal`, including the owner's Insurance Policy (2026-12-28; the owner reports the lawyer has approved it, with the refund published as non-refundable). Shipping Terms 8, Services and Home still describe insurance as optional or on request; see #37 for the open facts. | 3.11 |
+| 11 | **Lawyer review of legal pages** (all five tabs, CONTENT §13.1). Drafts are live on `#/legal`, including the owner's Insurance Policy (2026-12-28; the owner reports the lawyer has approved it, with the refund published as non-refundable). Shipping Terms 8, Services and Home now say insurance is mandatory (2026-12-28; the Shipping Terms 8 wording is new). Still open: the policy also says "strongly recommend" and "opt for insurance", and declared value is optional on the Ship and Quote forms; see #37 for the open facts. | 3.11 |
 | 12 | After a control action these stay browser-only: `statusMessage`, the audit log and the hold "frozen" flag (no columns). Decide whether to persist them. | 1.8 |
 | 14 | No email notification is sent when a contact message, callback, support ticket or payment proof arrives (needs an SMTP/email provider). Covers #21 and #30. | 2.1, 3.10 |
 | 15 | Sea legs are great-circle arcs, which cross land on some lanes (e.g. Shanghai → Rotterdam over Siberia). Decide whether to add real sea lanes (e.g. the MIT-licensed `searoute` data). | 2.3 |
@@ -224,6 +224,7 @@ Only open items are listed. Numbers are kept stable because code and docs refer 
 - 2026-12-27 `brand:` rebrand to Ship Crest Way: new logo and icons from `images/Logo.png`, info@shipcrestway.com, shipcrestway.com, default database `shipcrestway.db`. Colours unchanged.
 | Date | Task | Note |
 |---|---|---|
+| 2026-12-28 | `content:` insurance is mandatory | Services cover lines, Home technology card and Shipping Terms 8 now match the Insurance Policy. |
 | 2026-12-28 | `content:` Insurance Policy | New tab at `#/legal/insurance` with the owner's text; refund sentence published as non-refundable. Lawyer approval reported by the owner. |
 | 2026-12-27 | `fix:` www redirect | The server sends `www.shipcrestway.com` to `https://shipcrestway.com` with the same path (301; 308 for non-GET). Build passes; checked locally with Host headers. |
 | 2026-12-27 | **GitHub preparation** | Added README, CI workflow (install, build, test on Linux) and stricter `.gitignore`; corrected the repo address. |

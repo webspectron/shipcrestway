@@ -110,7 +110,7 @@ const INDUSTRIES: { id: IndustryTab; icon: React.ReactNode; title: string; body:
     id: 'tech',
     icon: <Zap size={16} />,
     title: 'Technology & Electronics',
-    body: 'High-value hardware and components moved securely, on time and fully insured on request.',
+    body: 'High-value hardware and components moved securely, on time and fully insured.',
     bullets: ['Secure vault option', 'Anti-static, protected packing guidance', 'Signature-only release'],
     image: 'industry-technology',
     alt: 'Server rack with network cables and status lights'

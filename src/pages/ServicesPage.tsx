@@ -52,7 +52,7 @@ const SERVICE_TIERS: ServiceTier[] = [
       { label: 'Dimensions', value: 'Up to 120 × 80 × 80 cm' },
       { label: 'Tracking', value: 'Every scan, live' },
       { label: 'Signature', value: 'Always' },
-      { label: 'Cover', value: 'Standard liability, with extended cover on request' }
+      { label: 'Cover', value: 'Cargo insurance required before dispatch' }
     ],
     idealFor: 'Contracts, samples, spare parts, urgent e-commerce orders',
     compare: { speed: 'Fastest available routing', modes: 'Air, door to door', maxWeight: '70 kg per piece', tracking: 'Every scan, live', signature: 'Always' },
@@ -73,7 +73,7 @@ const SERVICE_TIERS: ServiceTier[] = [
       { label: 'Dimensions', value: 'Pallet, container or project cargo' },
       { label: 'Tracking', value: 'Milestone updates at every gateway' },
       { label: 'Signature', value: 'At delivery' },
-      { label: 'Cover', value: 'Standard liability, with cargo insurance on request' }
+      { label: 'Cover', value: 'Cargo insurance required before dispatch' }
     ],
     idealFor: 'Stock replenishment, manufacturing inputs, distributor supply',
     compare: { speed: 'Fixed departures, predictable transit', modes: 'Air · Ocean · Road', maxWeight: 'Full container/truckload', tracking: 'Milestone updates at every gateway', signature: 'At delivery' }
@@ -92,7 +92,7 @@ const SERVICE_TIERS: ServiceTier[] = [
       { label: 'Vehicles', value: 'Cars, SUVs, motorcycles, light commercial' },
       { label: 'Tracking', value: 'Milestone updates plus vessel/carrier status' },
       { label: 'Signature', value: 'Condition report sign-off' },
-      { label: 'Cover', value: 'Marine insurance on request' }
+      { label: 'Cover', value: 'Cargo insurance required before dispatch' }
     ],
     idealFor: 'Dealers, exporters, relocations, fleet moves',
     compare: { speed: 'Scheduled vessel or carrier departures', modes: 'Container · RoRo · Enclosed carrier', maxWeight: 'Cars, SUVs, motorcycles, light commercial', tracking: 'Milestones plus vessel/carrier status', signature: 'Condition report sign-off' }
@@ -111,7 +111,7 @@ const SERVICE_TIERS: ServiceTier[] = [
       { label: 'Weight', value: 'Up to 30 kg per piece' },
       { label: 'Tracking', value: 'Every hand-off, with the seal number' },
       { label: 'Signature', value: 'ID-verified, named recipient only' },
-      { label: 'Cover', value: 'Declared-value cover on request' }
+      { label: 'Cover', value: 'Cargo insurance required before dispatch' }
     ],
     idealFor: 'Legal and financial documents, jewellery, pharmaceuticals, prototypes',
     compare: { speed: 'Door to door, restricted hand-offs', modes: 'Sealed, door to door', maxWeight: '30 kg per piece', tracking: 'Every hand-off, with the seal number', signature: 'ID-verified, named recipient only' }

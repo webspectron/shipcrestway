@@ -144,7 +144,7 @@ Shown for any address the site doesn't have (the server answers with status 404)
 1. **Automotive & Vehicles.** Spare parts, components and complete vehicles, moved to keep production lines and dealerships running. *Bullets:* Line-side parts express · Vehicle export & import documentation · Enclosed and container shipping.
 2. **Healthcare & Life Sciences.** Samples, medical devices and pharmaceuticals handled with care, controlled hand-offs and full traceability. *Bullets:* Temperature-sensitive handling (on request) · Sealed chain of custody · Priority customs lodgement.
 3. **E-Commerce & Retail.** Cross-border parcels, stock replenishment and returns for growing online brands. *Bullets:* Multi-piece shipments under one ID · Scheduled consolidations · Simple returns with linked tracking.
-4. **Technology & Electronics.** High-value hardware and components moved securely, on time and fully insured on request. *Bullets:* Secure vault option · Anti-static, protected packing guidance · Signature-only release.
+4. **Technology & Electronics.** High-value hardware and components moved securely, on time and fully insured. *Bullets:* Secure vault option · Anti-static, protected packing guidance · Signature-only release.
 - **Button on every tab** (owner approved 2026-09-28): `Get a Rate Quote`
 
 ### 2.7 Global network map (replaces "Active U.S. Trade Gateways")
@@ -221,22 +221,22 @@ Remove the invented client logos. Replace with an icon row: **Air Freight · Oce
 **Priority Express Courier**
 - *Summary:* Our fastest door-to-door service for urgent documents and parcels, worldwide.
 - *Highlights:* Same-day collection when booked before the cut-off · Fastest available air routing · Customs pre-alert and pre-clearance where possible · Signature on delivery
-- *Specs:* Weight: up to 70 kg per piece [confirm] · Dimensions: up to 120 × 80 × 80 cm [confirm] · Tracking: every scan, live · Signature: always · Cover: standard liability, with extended cover on request · Ideal for: contracts, samples, spare parts, urgent e-commerce orders
+- *Specs:* Weight: up to 70 kg per piece [confirm] · Dimensions: up to 120 × 80 × 80 cm [confirm] · Tracking: every scan, live · Signature: always · Cover: cargo insurance required before dispatch · Ideal for: contracts, samples, spare parts, urgent e-commerce orders
 
 **Scheduled Freight & Linehaul**
 - *Summary:* Air, ocean and road freight on fixed departures, built for regular volumes and predictable transit.
 - *Highlights:* Air freight consolidations · Ocean FCL and LCL · Cross-border road linehaul · Palletised and oversized cargo
-- *Specs:* Weight: from 70 kg to full container/truckload · Dimensions: pallet, container or project cargo · Tracking: milestone updates at every gateway · Signature: at delivery · Cover: standard liability, with cargo insurance on request · Ideal for: stock replenishment, manufacturing inputs, distributor supply
+- *Specs:* Weight: from 70 kg to full container/truckload · Dimensions: pallet, container or project cargo · Tracking: milestone updates at every gateway · Signature: at delivery · Cover: cargo insurance required before dispatch · Ideal for: stock replenishment, manufacturing inputs, distributor supply
 
 **Vehicle Shipping & Transport**
 - *Summary:* International and domestic shipping for cars, motorcycles and fleet vehicles.
 - *Highlights:* Container or RoRo shipping · Enclosed carrier option · Export/import documentation · Condition report with photos at collection and delivery
-- *Specs:* Vehicles: cars, SUVs, motorcycles, light commercial [confirm] · Tracking: milestone updates plus vessel/carrier status · Signature: condition report sign-off · Cover: marine insurance on request · Ideal for: dealers, exporters, relocations, fleet moves
+- *Specs:* Vehicles: cars, SUVs, motorcycles, light commercial [confirm] · Tracking: milestone updates plus vessel/carrier status · Signature: condition report sign-off · Cover: cargo insurance required before dispatch · Ideal for: dealers, exporters, relocations, fleet moves
 
 **Secure Vault & High-Value**
 - *Summary:* Sealed, tamper-evident transport with restricted hand-offs for valuables and sensitive cargo.
 - *Highlights:* Tamper-evident sealed pouches and cases · Restricted, named hand-offs · Photo and seal-number verification at each stage · ID-checked release
-- *Specs:* Weight: up to 30 kg per piece [confirm] · Tracking: every hand-off, with the seal number · Signature: ID-verified, named recipient only · Cover: declared-value cover on request · Ideal for: legal and financial documents, jewellery, pharmaceuticals, prototypes
+- *Specs:* Weight: up to 30 kg per piece [confirm] · Tracking: every hand-off, with the seal number · Signature: ID-verified, named recipient only · Cover: cargo insurance required before dispatch · Ideal for: legal and financial documents, jewellery, pharmaceuticals, prototypes
 
 ### 3.2 Comparison table
 - **H2:** `Compare speed and capability`
@@ -678,7 +678,7 @@ The text below is rendered from `src/data/legalDocs.ts`; change both together. P
 7. *Delivery and proof of delivery.*
    We deliver to the address on the booking. The delivery time and the name of the person who signed are recorded against your tracking ID as proof of delivery.
 8. *Liability and declared value.*
-   Our liability for loss or damage is limited. Unless you declare a value and take extended cover when you book, compensation is limited to the standard liability for your service and route, as confirmed at booking. We are not liable for delays or for indirect losses.
+   Our liability for loss or damage is limited. All shipments must be fully insured before dispatch; our Insurance Policy sets out the cover. Apart from that insurance, our compensation is limited to the standard liability for your service and route, as confirmed at booking. We are not liable for delays or for indirect losses.
 9. *Claims.*
    Tell us within 7 days of delivery. Include your tracking ID, a description of the problem, photos of the goods and the packaging, and proof of value (for example the commercial invoice). We will open a claim and keep you updated.
 10. *Return to sender.*
